@@ -29,4 +29,5 @@ git clone https://github.com/Malak-Elhusany/covid19-sentiment-analysis-lstm-vs-d
 cd covid19-sentiment-analysis-lstm-vs-distilbert
 
 pip install -r requirements.txt
+
 streamlit run app.py
