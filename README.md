@@ -25,9 +25,8 @@ An end-to-end Natural Language Processing (NLP) project comparing a **Bidirectio
 ## How to Run Locally
 
 1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Malak-Elhusany/covid19-sentiment-analysis-lstm-vs-distilbert.git](https://github.com/Malak-Elhusany/covid19-sentiment-analysis-lstm-vs-distilbert.git)
-   cd covid19-sentiment-analysis-lstm-vs-distilbert
+git clone https://github.com/Malak-Elhusany/covid19-sentiment-analysis-lstm-vs-distilbert.git
+cd covid19-sentiment-analysis-lstm-vs-distilbert
 
 pip install -r requirements.txt
 streamlit run app.py
