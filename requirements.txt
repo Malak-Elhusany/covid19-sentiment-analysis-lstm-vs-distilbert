@@ -1,0 +1,8 @@
+streamlit
+tensorflow
+torch
+transformers
+contractions
+nltk
+scikit-learn
+numpy
